@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+ "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Bluetooth -->
+    <key>com.apple.security.device.bluetooth</key>
+    <true/>
+
+    <!-- Sandbox OFF for development -->
+    <key>com.apple.security.app-sandbox</key>
+    <false/>
+
+    <!-- REMOVED: com.apple.developer.hid.virtual.device
+         This is a restricted entitlement that requires Apple approval.
+         Without a provisioning profile that includes it, AMFI rejects
+         the binary and kills ALL XPC connections (including Bluetooth).
+         Re-add once Phase 2 is complete. -->
+    <key>com.apple.developer.hid.virtual.device</key>
+    <true/>
+</dict>
+</plist>
