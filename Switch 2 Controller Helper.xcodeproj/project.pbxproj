@@ -24,6 +24,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		D604E0F32F90B58700CE58C8 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		D656512D2F903018007CB918 /* Switch 2 Controller Helper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Switch 2 Controller Helper.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D656513C2F90301A007CB918 /* Switch 2 Controller HelperTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Switch 2 Controller HelperTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D65651462F90301A007CB918 /* Switch 2 Controller HelperUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Switch 2 Controller HelperUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -75,6 +76,7 @@
 		D65651242F903018007CB918 = {
 			isa = PBXGroup;
 			children = (
+				D604E0F32F90B58700CE58C8 /* README.md */,
 				D656512F2F903018007CB918 /* Switch 2 Controller Helper */,
 				D656513F2F90301A007CB918 /* Switch 2 Controller HelperTests */,
 				D65651492F90301A007CB918 /* Switch 2 Controller HelperUITests */,
@@ -398,11 +400,13 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 832J6JB4V7;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Switch2Bridge needs Bluetooth to connect to your Nintendo Switch 2 Pro Controller.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "Switch2Bridge needs Bluetooth to connect to your Nintendo Switch 2 Pro Controller.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -430,11 +434,13 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 832J6JB4V7;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Switch2Bridge needs Bluetooth to connect to your Nintendo Switch 2 Pro Controller.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "Switch2Bridge needs Bluetooth to connect to your Nintendo Switch 2 Pro Controller.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

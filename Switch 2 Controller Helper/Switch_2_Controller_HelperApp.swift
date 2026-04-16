@@ -2,31 +2,21 @@
 //  Switch_2_Controller_HelperApp.swift
 //  Switch 2 Controller Helper
 //
-//  Created by Alex Chadwick on 4/15/26.
-//
+//  Single @main entry point — menu-bar-only app.
 
 import SwiftUI
-import SwiftData
 
 @main
 struct Switch_2_Controller_HelperApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
-        do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
-        } catch {
-            fatalError("Could not create ModelContainer: \(error)")
-        }
-    }()
+    @State private var controller = AppController()
 
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+        MenuBarExtra {
+            MenuBarView(controller: controller)
+        } label: {
+            Label("Switch2Bridge", systemImage: controller.menuBarIcon)
         }
-        .modelContainer(sharedModelContainer)
+        .menuBarExtraStyle(.window)
     }
 }

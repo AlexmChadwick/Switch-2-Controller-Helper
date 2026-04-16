@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+ "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Switch2BridgeDriver</string>
+
+    <key>CFBundleDisplayName</key>
+    <string>Switch2Bridge</string>
+
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+
+    <key>CFBundleVersion</key>
+    <string>2</string>
+
+    <key>CFBundleShortVersionString</key>
+    <string>1.1.0</string>
+
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+
+    <!-- Menu-bar-only: no Dock icon -->
+    <key>LSUIElement</key>
+    <true/>
+
+    <!-- Bluetooth TCC prompt string -->
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Switch2Bridge needs Bluetooth to connect to your Nintendo Switch 2 Pro Controller and send rumble feedback.</string>
+
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>Switch2Bridge needs Bluetooth to connect to your Nintendo Switch 2 Pro Controller and send rumble feedback.</string>
+
+    <key>LSMinimumSystemVersion</key>
+    <string>15.0</string>
+</dict>
+</plist>
